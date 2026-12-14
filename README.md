@@ -26,7 +26,7 @@
 
 ## 👉 [https://t.me/KeyCraftShopBot?start=REF-1F340176](https://t.me/KeyCraftShopBot?start=REF-1F340176) 👈
 
-****点链接进机器人，即领 40 亿****
+## 点链接进机器人，即领 40 亿
 
 </div>
 
